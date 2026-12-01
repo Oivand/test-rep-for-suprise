@@ -1,7 +1,7 @@
 name: Завести Баг (Bug Report)
 description: Сообщите нам о поломке, чтобы мы могли ее исправить
 title: "[Bug]: "
-labels: ["bug"]
+labels: 
 body:
   - type: markdown
     attributes:
